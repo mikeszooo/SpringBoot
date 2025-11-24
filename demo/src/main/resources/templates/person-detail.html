@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Szczegoly osoby</title>
+</head>
+<body>
+<h1>Szczegoly osoby</h1>
+
+<p>Imie: <span th:text="${person.firstName}"></span></p>
+<p>Nazwisko: <span th:text="${person.familyName}"></span></p>
+
+<p><a th:href="@{/people}">Powrot</a></p>
+</body>
+</html>
